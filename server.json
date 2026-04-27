@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.MukundaKatta/agentfit",
+  "description": "Token-aware message truncation. Fit a chat history into your model's context budget with drop-oldest, drop-middle, or priority strategies.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/MukundaKatta/agentfit-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/MukundaKatta/agentfit-mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@mukundakatta/agentfit-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
